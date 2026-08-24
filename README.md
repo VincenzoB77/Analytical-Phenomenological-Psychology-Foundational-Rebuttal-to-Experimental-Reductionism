@@ -1,10 +1,10 @@
-ANALYTICAL PHENOMENOLOGICAL PSYCHOLOGY: A Foundational Rebuttal to Experimental Reductionism
+# **ANALYTICAL PHENOMENOLOGICAL PSYCHOLOGY: A Foundational Rebuttal to Experimental Reductionism**
 
-The Irreducibility of the Psyche
+## **The Irreducibility of the Psyche**
 
-Why Psychology Cannot Be Reduced to Experimental Psychophysics:
+### **Why Psychology Cannot Be Reduced to Experimental Psychophysics:  
+A Clinical, Phenomenological, and Epistemological Argument**
 
-A Clinical, Phenomenological, and Epistemological Argument
 
 Dr. Vincenzo Bumbalo, MD 
 
