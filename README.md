@@ -1,12 +1,19 @@
 ANALYTICAL PHENOMENOLOGICAL PSYCHOLOGY: A Foundational Rebuttal to Experimental Reductionism
+
 The Irreducibility of the Psyche
+
 Why Psychology Cannot Be Reduced to Experimental Psychophysics:
+
 A Clinical, Phenomenological, and Epistemological Argument
 
 Dr. Vincenzo Bumbalo, MD 
+
 Analytical Psychotherapist | Jungian Oriented Psychoanalyst Clinical 
+
 Phenomenologist | Independent Researcher in Psychology and Linguistics 
+
 Developer of the Bumbalo Model of Egocentric Language 
+
 Founder of Analytical Phenomenological Psychology 
 
 Clifton Park, New York State, USA
