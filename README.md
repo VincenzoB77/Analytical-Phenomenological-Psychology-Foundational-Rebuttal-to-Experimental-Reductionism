@@ -5,22 +5,25 @@
 ### Why Psychology Cannot Be Reduced to Experimental Psychophysics:  
 **A Clinical, Phenomenological, and Epistemological Argument**
 
-
-
 Dr. Vincenzo Bumbalo, MD 
 
-Analytical Psychotherapist | Jungian Oriented Psychoanalyst Clinical 
+Analytical Psychotherapist
 
-Phenomenologist | Independent Researcher in Psychology and Linguistics 
+Jungian-oriented Psychoanalyst
 
-Developer of the Bumbalo Model of Egocentric Language 
+Clinical Phenomenologist
 
-Founder of Analytical Phenomenological Psychology 
+Independent Researcher in Psychology and Linguistics
+
+Developer of the Bumbalo Model of Egocentric Language
+
+Theoretical Founder of the Theory of Adult Ordinariness
+
+Founder of Analytical Phenomenological Psychology
 
 Clifton Park, New York State, USA
 
 Dr. Vincenzo Bumbalo is the founder of Analytical Phenomenological Psychology (APP), a paradigm that weaves symbol, experience, language, and embodiment into a single interpretive fabric. APP understands the psyche as a symbolic phenomenological field, a living space in which experience takes shape through images, gestures, words, and inner movements. In an era dominated by reductionism, Bumbalo’s work restores depth to psychological life and opens a new theoretical landscape within contemporary psychology. His publications form the foundation of an emerging discipline that seeks to comprehend the psyche in its full complexity, without simplifications or shortcuts.
-
 
 Abstract
 
